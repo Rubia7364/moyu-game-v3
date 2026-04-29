@@ -38,6 +38,7 @@
         <div class="hud-item"><span id="timer">30s</span></div>
     </div>
     <div id="taskHint">选择一个任务开始</div>
+    <button id="exitBtn" style="position: fixed; top: 20px; right: 20px; padding: 10px 20px; font-size: 16px; font-weight: bold; color: white; background: rgba(255, 107, 107, 0.9); border: none; border-radius: 25px; cursor: pointer; z-index: 101; display: none;" onclick="exitGame()">退出游戏</button>
     <div id="startScreen" class="screen">
         <h1 class="title">🐟 摸鱼工坊 v3.0</h1>
         <p style="color: #FFD700; font-size: 18px; margin-bottom: 20px;">图片与游戏完美契合</p>
@@ -164,11 +165,13 @@
             else { canvas.width = Math.min(window.innerWidth - 40, CONFIG.canvasWidth); canvas.height = canvas.width / targetRatio; }
         }
         function startGame(taskIndex) {
+            document.getElementById("exitBtn").style.display = "block";
             selectedTaskIndex = taskIndex; gameState = 'playing'; score = 0; lives = CONFIG.maxLives; combo = 0;
             updateUI(); document.getElementById('startScreen').classList.add('hidden');
             startNewTask(); gameLoop(performance.now());
         }
         function restartGame() { document.getElementById('gameOverScreen').classList.add('hidden'); document.getElementById('startScreen').classList.remove('hidden'); }
+        function exitGame() { gameState = "start"; document.getElementById("exitBtn").style.display = "none"; document.getElementById("startScreen").classList.remove("hidden"); }
         function startNewTask() {
             if (selectedTaskIndex === -1) currentTask = TASKS[Math.floor(Math.random() * TASKS.length)];
             else currentTask = TASKS[selectedTaskIndex];
@@ -183,6 +186,7 @@
         }
         function failTask() { lives--; combo = 0; updateUI(); if (lives <= 0) gameOver(); else setTimeout(() => startNewTask(), 500); }
         function gameOver() { gameState = 'gameover'; document.getElementById('finalScore').textContent = score; document.getElementById('gameOverScreen').classList.remove('hidden'); }
+            document.getElementById("exitBtn").style.display = "none";
         function update(deltaTime) { if (gameState !== 'playing') return; taskTimer -= deltaTime; updateTimer(); updateParticles(deltaTime); if (taskTimer <= 0) failTask(); }
         function render() {
             ctx.clearRect(0, 0, canvas.width, canvas.height);
