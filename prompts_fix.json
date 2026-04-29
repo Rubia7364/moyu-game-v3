@@ -1,0 +1,14 @@
+{
+  "elements": {
+    "cookie": {
+      "states": {
+        "plain": "cartoon style round cookie dough, light brown color, ABSOLUTELY NO chocolate chips, COMPLETELY SMOOTH flat surface, EMPTY cookie with ZERO toppings, plain bare cookie, circular shape, top-down view, soft lighting, clean edges, simple details, game asset style, white background, 512x512px"
+      }
+    },
+    "strawberry": {
+      "states": {
+        "seedless": "cartoon style fresh strawberry, bright red color, ABSOLUTELY NO SEEDS, COMPLETELY SMOOTH red surface, ZERO seeds, CLEAN strawberry with NO yellow dots, seedless strawberry, front view, soft lighting, glossy surface, simple details, game asset style, white background, 512x512px"
+      }
+    }
+  }
+}

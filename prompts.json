@@ -1,0 +1,28 @@
+{
+  "game_name": "摸鱼工坊 v3.0",
+  "style": "cartoon",
+  "view": "top_down",
+  "elements": {
+    "soda_cracker": {
+      "base_description": "thin flat soda cracker biscuit, single piece",
+      "states": {
+        "blank": "cartoon style thin flat soda cracker biscuit, single piece, light beige color, completely smooth surface with no holes at all, rectangular shape, top-down view, soft lighting, clean edges, simple texture, game asset style, white background, 512x512px",
+        "with_holes": "cartoon style thin flat soda cracker biscuit, single piece, light beige color, with evenly distributed small round holes, rectangular shape, top-down view, soft lighting, clean edges, simple texture, game asset style, white background, 512x512px"
+      }
+    },
+    "cookie": {
+      "base_description": "round cookie dough, flat circular shape",
+      "states": {
+        "plain": "cartoon style round cookie dough, light brown color, completely smooth flat surface with no chocolate chips at all, circular shape, top-down view, soft lighting, clean edges, simple details, game asset style, white background, 512x512px",
+        "with_chips": "cartoon style round cookie with chocolate chips, light brown dough, dark brown chocolate chips scattered on surface, circular shape, top-down view, soft lighting, clean edges, simple details, game asset style, white background, 512x512px"
+      }
+    },
+    "strawberry": {
+      "base_description": "fresh strawberry with visible seeds",
+      "states": {
+        "with_seeds": "cartoon style fresh strawberry, bright red color, with large prominent yellow seeds clearly visible and scattered on surface, seeds are big and easy to see, front view, soft lighting, glossy surface, simple details, game asset style, white background, 512x512px",
+        "seedless": "cartoon style fresh strawberry, bright red color, completely smooth surface with absolutely no seeds at all, clean red appearance, front view, soft lighting, glossy surface, simple details, game asset style, white background, 512x512px"
+      }
+    }
+  }
+}
